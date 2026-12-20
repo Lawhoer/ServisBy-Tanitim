@@ -28,17 +28,57 @@ Motosiklet servisleri için geliştirilmiş masaüstü yönetim programı. Motos
 
 Görüntülerdeki firma, müşteri, plaka ve tutarların tamamı örnektir.
 
-| Servis detayı | Motosiklet kabul |
-| --- | --- |
-| ![Servis detayı](screenshots/servis-detayi.png) | ![Motosiklet kabul](screenshots/motosiklet-kabul.png) |
+### Servis
 
-| Teslim belgesi | Stok listesi |
+| Servis penceresi | Motosiklet kabul |
 | --- | --- |
-| ![Teslim belgesi](screenshots/teslim-belgesi.png) | ![Stok listesi](screenshots/stok-listesi.png) |
+| ![Servis penceresi](screenshots/servis-penceresi.png) | ![Motosiklet kabul](screenshots/motosiklet-kabul.png) |
 
-| Müşteri listesi | Motosiklet listesi |
+| Parça seçme | Kapatılmış servis |
 | --- | --- |
-| ![Müşteri listesi](screenshots/cari-listesi.png) | ![Motosiklet listesi](screenshots/motosiklet-listesi.png) |
+| ![Parça seçme](screenshots/parca-secme.png) | ![Kapatılmış servis](screenshots/servis-detayi.png) |
+
+| Servisi kapatma | Ödeme alma |
+| --- | --- |
+| ![Servisi kapatma](screenshots/servis-kapatma.png) | ![Ödeme alma](screenshots/odeme.png) |
+
+| Teslim belgesi | Gelişmiş filtre |
+| --- | --- |
+| ![Teslim belgesi](screenshots/teslim-belgesi.png) | ![Gelişmiş filtre](screenshots/gelismis-filtre.png) |
+
+### Stok
+
+| Stok listesi | Stok hareketleri |
+| --- | --- |
+| ![Stok listesi](screenshots/stok-listesi.png) | ![Stok hareketleri](screenshots/stok-hareketleri.png) |
+
+| Parçanın kullanım geçmişi | Muadil parçalar |
+| --- | --- |
+| ![Parçanın kullanım geçmişi](screenshots/stok-kullanim-gecmisi.png) | ![Muadil parçalar](screenshots/muadil-parcalar.png) |
+
+| Stok giriş ve çıkış |  |
+| --- | --- |
+| ![Stok giriş ve çıkış](screenshots/stok-giris-cikis.png) |  |
+
+### Müşteriler
+
+| Müşteri listesi | Servisler ve ödemeler |
+| --- | --- |
+| ![Müşteri listesi](screenshots/cari-listesi.png) | ![Servisler ve ödemeler](screenshots/servisler-ve-odemeler.png) |
+
+| Müşterinin servis geçmişi |  |
+| --- | --- |
+| ![Müşterinin servis geçmişi](screenshots/musteri-servis-gecmisi.png) |  |
+
+### Motosikletler
+
+| Motosiklet listesi | Motosikletin servis geçmişi |
+| --- | --- |
+| ![Motosiklet listesi](screenshots/motosiklet-listesi.png) | ![Motosikletin servis geçmişi](screenshots/motosiklet-gecmisi.png) |
+
+| Yeni motosiklet |  |
+| --- | --- |
+| ![Yeni motosiklet](screenshots/yeni-motosiklet.png) |  |
 
 ## Teknolojiler
 
