@@ -54,6 +54,12 @@ Motosiklet servisleri için geliştirilmiş bir Windows masaüstü programı. Se
 
 Kod dört katmana ayrılır: arayüz, iş kuralları, veri erişimi ve veri modelleri. Katmanların birbirine yanlış yönde bağlanmadığını da testler denetler. Projede birim ve entegrasyon testlerinden oluşan 480'den fazla test var.
 
+## Geliştirme süreci
+
+- Her `v*` etiketinde GitHub Actions testleri çalıştırır, sürümü derler ve yayınlar.
+- Sürüm notları bu reponun [Releases](../../releases) sayfasında.
+- Program lisanslıdır; kurulum dosyası yalnızca lisans sahiplerine verilir.
+
 ## Ekran görüntüleri
 
 Görüntülerdeki firma, müşteri, plaka ve tutarların tamamı örnektir.
