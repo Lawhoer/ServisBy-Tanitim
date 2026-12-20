@@ -1,28 +1,28 @@
 # ServisBy
 
-Motosiklet servisleri için geliştirilmiş masaüstü yönetim programı. Motosikletin servise kabulünden teslimine kadar yapılan işleri, müşteri, stok ve ödeme kayıtlarıyla birlikte tek yerde tutar. .NET MAUI Blazor ile geliştirildi.
+Motosiklet servisleri için geliştirilmiş bir Windows masaüstü programı. Servis kayıtlarını, müşteri hesaplarını, stoğu ve ödemeleri tek yerde toplar.
 
-> Bu repo yalnızca tanıtım içindir. Program aktif olarak kullanıldığı için kaynak kodu paylaşılmıyor.
+> Bu repo yalnızca tanıtım içindir, kaynak kodu paylaşılmıyor.
 
 ![Servis listesi](screenshots/servis-listesi.png)
 
 ## Nasıl çalışır?
 
-1. **Kabul:** Motosiklet plaka veya şase numarasıyla bulunur, müşterinin şikâyetleri ve ustanın ilk izlenimi kaydedilir.
+1. **Kabul:** Motosiklet plaka veya şase numarasıyla bulunur. Müşterinin şikâyetleri ve ustanın ilk izlenimi kaydedilir.
 2. **İşlem:** Kullanılan parçalar, işçilikler, notlar ve fotoğraflar servis kaydına eklenir.
-3. **Kapanış:** Servis kapatılınca tutar müşterinin hesabına yazılır, parçalar stoktan düşer.
-4. **Teslim:** Ödeme alınır ve teslim belgesi yazdırılır.
+3. **Kapanış:** Servis kapatıldığında tutar müşterinin hesabına borç yazılır, kullanılan parçalar stoktan düşer.
+4. **Teslim:** Ödeme kaydedilir ve teslim belgesi yazdırılır.
 
 ## Özellikler
 
-- **Servis takibi:** Durum, danışman, kilometre, şikâyet, not ve fotoğraf kayıtları
-- **Motosiklet geçmişi:** Plaka veya sahip değişse de şase numarasına bağlı servis geçmişi
-- **Müşteri hesapları:** Bakiye, servis bazında ödenen ve kalan tutar, parçalı ödeme
-- **Stok:** Parça ve hizmet kataloğu, barkod, giriş ve çıkış, asgari stok uyarısı, muadil parçalar
-- **Belgeler:** Firmanın kendi logosu ve metinleriyle A4 kabul ve teslim belgeleri
-- **Kullanıcılar:** Kişiye özel yetkiler ve hassas bilgileri gizleme
-- **Sade mod:** Daha basit kullanım isteyen servisler için kısaltılmış ekranlar
-- **Yedekleme:** Otomatik yedek alma ve geri yükleme
+- **Servis takibi:** Her servisin durumu, şikâyetleri, parçaları, işçilikleri, notları ve fotoğrafları tek kayıtta durur.
+- **Motosiklet geçmişi:** Geçmiş şase numarasına bağlıdır, plaka veya sahip değişse de kaybolmaz.
+- **Müşteri hesapları:** Müşterinin bakiyesi ve her servisin ödenen ve kalan tutarı görünür. Ödeme parça parça alınabilir.
+- **Stok:** Parça giriş ve çıkışları, asgari stok uyarısı, barkodla ekleme ve muadil parçalar.
+- **Belgeler:** Firmanın kendi logosu ve metinleriyle A4 kabul ve teslim belgeleri.
+- **Yetkiler:** Her kullanıcının neleri görüp yapabileceği ayrı ayrı belirlenir.
+- **Sade mod:** Stok ve personel takibine ihtiyaç duymayan servisler için daha az ekranlı kullanım.
+- **Yedekleme:** Otomatik yedek alma ve yedekten geri yükleme.
 
 ## Ekran görüntüleri
 
@@ -30,45 +30,41 @@ Görüntülerdeki firma, müşteri, plaka ve tutarların tamamı örnektir.
 
 ### Servis
 
-| Servis penceresi | Motosiklet kabul |
+| Motosiklet kabul | Parça seçme |
 | --- | --- |
-| ![Servis penceresi](screenshots/servis-penceresi.png) | ![Motosiklet kabul](screenshots/motosiklet-kabul.png) |
+| ![Motosiklet kabul](screenshots/motosiklet-kabul.png) | ![Parça seçme](screenshots/parca-secme.png) |
 
-| Parça seçme | Kapatılmış servis |
+| Servis penceresi | Servisi kapatma |
 | --- | --- |
-| ![Parça seçme](screenshots/parca-secme.png) | ![Kapatılmış servis](screenshots/servis-detayi.png) |
+| ![Servis penceresi](screenshots/servis-penceresi.png) | ![Servisi kapatma](screenshots/servis-kapatma.png) |
 
-| Servisi kapatma | Ödeme alma |
+| Kapatılmış servis | Ödeme alma |
 | --- | --- |
-| ![Servisi kapatma](screenshots/servis-kapatma.png) | ![Ödeme alma](screenshots/odeme.png) |
+| ![Kapatılmış servis](screenshots/servis-detayi.png) | ![Ödeme alma](screenshots/odeme.png) |
 
-| Teslim belgesi | Gelişmiş filtre |
-| --- | --- |
-| ![Teslim belgesi](screenshots/teslim-belgesi.png) | ![Gelişmiş filtre](screenshots/gelismis-filtre.png) |
+### Teslim belgesi
+
+![Teslim belgesi](screenshots/teslim-belgesi.png)
 
 ### Stok
 
-| Stok listesi | Stok hareketleri |
+![Stok listesi](screenshots/stok-listesi.png)
+
+| Stok hareketleri | Stok giriş ve çıkış |
 | --- | --- |
-| ![Stok listesi](screenshots/stok-listesi.png) | ![Stok hareketleri](screenshots/stok-hareketleri.png) |
+| ![Stok hareketleri](screenshots/stok-hareketleri.png) | ![Stok giriş ve çıkış](screenshots/stok-giris-cikis.png) |
 
 | Parçanın kullanım geçmişi | Muadil parçalar |
 | --- | --- |
 | ![Parçanın kullanım geçmişi](screenshots/stok-kullanim-gecmisi.png) | ![Muadil parçalar](screenshots/muadil-parcalar.png) |
 
-| Stok giriş ve çıkış |  |
-| --- | --- |
-| ![Stok giriş ve çıkış](screenshots/stok-giris-cikis.png) |  |
-
 ### Müşteriler
 
-| Müşteri listesi | Servisler ve ödemeler |
-| --- | --- |
-| ![Müşteri listesi](screenshots/cari-listesi.png) | ![Servisler ve ödemeler](screenshots/servisler-ve-odemeler.png) |
+![Müşteri listesi](screenshots/cari-listesi.png)
 
-| Müşterinin servis geçmişi |  |
+| Servisler ve ödemeler | Müşterinin servis geçmişi |
 | --- | --- |
-| ![Müşterinin servis geçmişi](screenshots/musteri-servis-gecmisi.png) |  |
+| ![Servisler ve ödemeler](screenshots/servisler-ve-odemeler.png) | ![Müşterinin servis geçmişi](screenshots/musteri-servis-gecmisi.png) |
 
 ### Motosikletler
 
@@ -76,14 +72,10 @@ Görüntülerdeki firma, müşteri, plaka ve tutarların tamamı örnektir.
 | --- | --- |
 | ![Motosiklet listesi](screenshots/motosiklet-listesi.png) | ![Motosikletin servis geçmişi](screenshots/motosiklet-gecmisi.png) |
 
-| Yeni motosiklet |  |
-| --- | --- |
-| ![Yeni motosiklet](screenshots/yeni-motosiklet.png) |  |
-
 ## Teknolojiler
 
 - C#, .NET 8
-- .NET MAUI Blazor Hybrid (Windows)
+- .NET MAUI Blazor Hybrid
 - Entity Framework Core, SQL Server
 - Tailwind CSS
 - xUnit
