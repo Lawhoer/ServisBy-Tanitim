@@ -24,6 +24,36 @@ Motosiklet servisleri için geliştirilmiş bir Windows masaüstü programı. Se
 - **Sade mod:** Stok ve personel takibine ihtiyaç duymayan servisler için daha az ekranlı kullanım.
 - **Yedekleme:** Otomatik yedek alma ve yedekten geri yükleme.
 
+## Teknik zorluklar ve çözümler
+
+### Plakası ve sahibi değişen motosiklet
+
+Plaka kimlik olarak kullanılsaydı, plaka değiştiğinde servis geçmişi ikiye bölünürdü. Bu yüzden motosiklet şase numarasıyla tanınır. Her servis kaydı ayrıca o günkü plakayı ve sahibini saklar, böylece eski belgeler ve borçlar değişmez.
+
+### Tutarlı bakiye ve stok
+
+Servis kapatılırken belge, müşteri borcu, stok ve servis durumu birlikte değişir. Hepsi tek bir veritabanı işleminde yapılır, bir adım başarısız olursa tamamı geri alınır. Bakiyeler üzerine ekleme yapılarak değil, her seferinde geçerli belgelerden baştan hesaplanır. Böylece zamanla hata birikmez.
+
+### Geri alınabilir işlemler
+
+Kapatılan servis kilitlenir. Yanlışlık varsa kayıt silinmez, kapanış nedeniyle birlikte geri alınır. Parçalar stoğa döner, borç düşer, eski belge iptal edilmiş olarak geçmişte kalır.
+
+### Aynı anda verilen numaralar
+
+İki kullanıcı aynı anda kayıt açarsa ikisine de aynı numara üretilebilir. Veritabanındaki benzersizlik kuralı ikinci kaydı reddeder, program da yeni bir numara üretip tekrar dener.
+
+### Kaybolmayan liste konumu
+
+Detay ve geçmiş ekranları sayfa değiştirmek yerine üst üste pencerelerde açılır. Pencere kapanınca liste aynı filtre ve aynı konumla yerinde durur.
+
+### Uzun süre açık kalan uygulama
+
+Masaüstünde tek bir veritabanı bağlamını gün boyu açık tutmak eski veri göstermeye ve takip hatalarına yol açar. Bu yüzden her işlem kendi kısa ömürlü bağlamıyla çalışır.
+
+## Mimari ve testler
+
+Kod dört katmana ayrılır: arayüz, iş kuralları, veri erişimi ve veri modelleri. Katmanların birbirine yanlış yönde bağlanmadığını da testler denetler. Projede birim ve entegrasyon testlerinden oluşan 480'den fazla test var.
+
 ## Ekran görüntüleri
 
 Görüntülerdeki firma, müşteri, plaka ve tutarların tamamı örnektir.
